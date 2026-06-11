@@ -1,0 +1,1 @@
+Al consultar la ruta GET /reportes, el servidor devuelve la lista de reportes registrados previamente. La información se muestra en formato JSON e incluye el id, el tipo y la descripción de cada reporte.
